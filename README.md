@@ -27,6 +27,7 @@ The test focuses on selecting multiple options and dismissing the Filters screen
 
 ## Project Structure
 
+```text
 Jetsnack-QA-Assignment/
 │
 ├── Automation/
@@ -39,6 +40,7 @@ Jetsnack-QA-Assignment/
 │   └── BUG-16/
 │
 └── README.md
+```
 
 ## Prerequisites
 
