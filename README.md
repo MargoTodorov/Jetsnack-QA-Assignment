@@ -27,11 +27,16 @@ The test focuses on selecting multiple options and dismissing the Filters screen
 
 ## Project Structure
 
-```text
 Jetsnack-QA-Assignment/
 │
 ├── Automation/
 │   └── selecting_multiple_filters.yaml
+│
+├── Evidence/
+│   ├── BUG-01/
+│   ├── BUG-02/
+│   ├── ...
+│   └── BUG-16/
 │
 └── README.md
 ```
@@ -95,6 +100,7 @@ It also verifies that the user can dismiss the Filters screen by tapping outside
 - How to create and execute UI automation flows using Maestro Studio.
 - How to identify UI elements and interact with them using YAML commands.
 - How to handle application loading delays using `extendedWaitUntil`.
+- I learned how to handle slow application startup by increasing the wait timeout to 45 seconds, ensuring that the Filters entry point was available before interacting with it.
 - Why synchronization and reliable element identification are important in UI automation.
 - How to investigate failed assertions and adjust the automation approach based on the actual application behavior.
 
