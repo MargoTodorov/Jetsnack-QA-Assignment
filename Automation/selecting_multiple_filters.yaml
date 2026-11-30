@@ -1,0 +1,47 @@
+appId: com.example.jetsnack
+---
+- launchApp:
+    clearState: true
+
+# Wait for JetSnack to load
+- extendedWaitUntil:
+    visible: "filters"
+    timeout: 45000
+
+# Open Filters screen
+- tapOn: "filters"
+
+- waitForAnimationToEnd
+
+# Select sorting option
+- assertVisible: "Alphabetical"
+- tapOn: "Alphabetical"
+
+# Select the most expensive price category
+- assertVisible:
+    text: "$$$$"
+    index: 19
+
+- tapOn:
+    text: "$$$$"
+    index: 19
+
+# Select the second most expensive price category
+- assertVisible:
+    text: "$$$"
+    index: 18
+
+- tapOn:
+    text: "$$$"
+    index: 18
+
+# Select Chips & Crackers category
+- assertVisible: "Chips & crackers"
+- tapOn: "Chips & crackers"
+
+# Close Filters by tapping outside the screen
+- tapOn:
+    point: 0%,3%
+
+# Verify that Filters screen is closed
+- assertNotVisible: "Chips & crackers"
